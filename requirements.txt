@@ -1,0 +1,9 @@
+# Project dependencies
+fastapi
+uvicorn[standard]
+pydantic
+networkx
+pandas
+numpy
+scikit-learn
+requests  # For demo script
